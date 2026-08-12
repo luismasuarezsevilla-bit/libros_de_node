@@ -106,3 +106,4 @@ curl -X POST http://localhost:3000/api/reservas -H "Content-Type: application/js
 ---
 
 Si quieres, puedo agregar ejemplos de Postman, scripts de migración o un `docker-compose.yml` para PostgreSQL.# libros_de_node
+# libros_de_node
